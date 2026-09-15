@@ -1,0 +1,74 @@
+<div class="col-md-12">
+	<div class="card card-container">
+	  <!--img
+		id="profile-img"
+		src="//ssl.gstatic.com/accounts/ui/avatar_2x.png"
+		class="profile-img-card"
+	  /-->
+		<h2>Sign up Here</h2>
+		<div style="color : red" *ngIf='error'>{{error}}</div>
+		<div style="color : green" *ngIf='success'>{{success}}</div>
+		<form name='signupForm' (submit)="doSignup()">
+			<table>
+				<tr>
+					<td>Username:</td>
+					<td><input type='text' name='username' [(ngModel)]="username"></td>
+				</tr>
+				<tr>
+					<td>Password:</td>
+					<td><input type='password' name='password' [(ngModel)]="password"/></td>
+				</tr>
+				<tr>
+					<td>Email:</td>
+					<td><input type='email' name='email' [(ngModel)]="email"/></td>
+				</tr>
+				<tr>
+					<td>Roles:</td>
+					<td>
+						<div *ngFor="let role of user_roles">
+							<input [(ngModel)]="role.selected" name="{{ role.name }}" type="checkbox" id="{{role.name}}" (change)="onChangeCategory($event, role)">
+							<label class="form-check-label" for="{{role.name}}">
+								{{role.name}}
+							</label>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td>Telefono:</td>
+					<td><input type='email' name='email' [(ngModel)]="telefono"/></td>
+				</tr>
+				<tr>
+					<td>Nome:</td>
+					<td><input type='email' name='email' [(ngModel)]="nome"/></td>
+				</tr>
+				<tr>
+					<td>Cognome:</td>
+					<td><input type='email' name='email' [(ngModel)]="cognome"/></td>
+				</tr>
+
+				<tr>
+					<td><input name="submit" type="submit" value="Signup" /></td>
+					<td>Have account? <a href="/signin" routerLink="/signin">Signin</a></td>
+				</tr>
+			</table>
+		</form>
+	</div>
+</div>
+<!--div>
+	<h2>Lista 1</h2>
+	<ul>
+	  <li *ngFor="let item of list1">
+		{{ item }}
+		<button (click)="moveToSecondList(item)">Sposta a Lista 2</button>
+	  </li>
+	</ul>
+  </div>
+  <div>
+	<h2>Lista 2</h2>
+	<ul>
+	  <li *ngFor="let item of list2">
+		{{ item }}
+		<button (click)="moveToFirstList(item)">Sposta a Lista 1</button>
+	  </li>
+	</ul>
+  </div-->

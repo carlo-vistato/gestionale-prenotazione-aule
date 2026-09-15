@@ -1,0 +1,30 @@
+<h2> Lista Prenotazioni </h2>
+<table class = "table table-striped">
+    <thead>
+        <tr>
+            <th> Data Evento </th>
+            <th> Ora Scolastica </th>
+            <th> Aula </th>
+            <th> Richiedente </th>
+            <th> Evento </th>
+            <th> Approvato </th>
+            <th> Actions </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let prenotazione of prenotazioni" >
+            <!--td> {{ formatDatePrenotazione(prenotazione.data) }}</td-->
+            <td> {{ prenotazione.data | dateFormat:'dd/MM/yyyy' }}</td>
+            <td> {{ prenotazione.ora_scolastica }} </td>
+            <td> {{ prenotazione.aula?.descrizione }} </td>
+            <td> {{ prenotazione.utente_richiedente }} </td>
+            <td> {{ prenotazione.descr_evento }} </td>
+            <td> {{ prenotazione.approva_preside?.stato }} </td>
+            <td>
+                <button (click) = "updatePrenotazione(prenotazione.id)" class = "btn btn-info"> Update</button>
+                <button (click) = "deletePrenotazione(prenotazione.id)" class = "btn btn-danger" style="margin-left: 10px"> Delete</button>
+                <button (click) = "prenotazioneDetails(prenotazione.id)" class = "btn btn-info" style="margin-left: 10px"> View</button>
+            </td>
+        </tr>
+    </tbody>
+</table>

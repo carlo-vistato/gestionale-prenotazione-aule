@@ -1,0 +1,50 @@
+<div class="col-md-6 offset-md-3">
+    <h3> Crea Prenotazione </h3>
+    <form (ngSubmit) = "onSubmit()">
+ 
+        
+        <div class="form-group">
+            <label> Data</label>
+            <input type="date" class ="form-control" id = "data"
+                [(ngModel)] = "prenotazione.data" name = "data" >
+        </div>
+
+        <div class="form-group">
+            <label> Ora Scolastica</label>
+            <input type="number" class ="form-control" id = "ora_scolastica"
+                [(ngModel)] = "prenotazione.ora_scolastica" name = "ora_scolastica" >
+        </div>
+
+        <div class="form-group">
+            <label> Aula</label>
+            <select id="aula_id" class ="form-control"
+                [(ngModel)] = "prenotazione.id_aula" name = "id_aula" required>
+                <option value="1">Aula Magna</option>    
+                <option value="2">Aula Grandi conferenze</option>    
+                <option value="3">Aula Piccole conferenze</option>    
+            </select>
+        </div>        
+
+        <div class="form-group">
+            <label> Evento</label>
+            <input type="text" class ="form-control" id = "descr_evento"
+                [(ngModel)] = "prenotazione.descr_evento" name = "descr_evento">
+        </div>
+
+        <div class="form-group">
+            <label> Classi Partecipanti</label>
+            <input type="text" class ="form-control" id = "classi_partecipanti"
+                [(ngModel)] = "prenotazione.classi_partecipanti" name = "classi_partecipanti">
+        </div>
+    
+        <div class="form-group">
+            <label> Numero Partecipanti</label>
+            <input type="text" class ="form-control" id = "num_partecipanti"
+                [(ngModel)] = "prenotazione.num_partecipanti" name = "num_partecipanti">
+        </div>
+
+
+        <button class = "btn btn-success" type ="submit">Submit</button>
+    
+    </form>
+    </div> 

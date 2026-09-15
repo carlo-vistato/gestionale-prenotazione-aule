@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../springboot-test-definitivo"
+		},
+		{
+			"path": "../../front-end2"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}

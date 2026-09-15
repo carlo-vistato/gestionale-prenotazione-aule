@@ -1,0 +1,29 @@
+<h2> Lista Utenti </h2>
+<table class = "table table-striped">
+    <thead>
+        <tr>
+            <th> Username </th>
+            <th> Email </th>
+            <th> Telefono </th>
+            <th> Nome</th>
+            <th> Cognome </th>
+            <th> Ruolo </th>
+            <th> Actions </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let user of users" >
+            <td> {{ user.username }} </td>
+            <td> {{ user.email }} </td>
+            <td> {{ user.telefono }} </td>
+            <td> {{ user.nome }} </td>
+            <td> {{ user.cognome }} </td>
+            <td> {{ user.ruolo.descrizione }} </td>
+            <td>
+                <button (click) = "updateUser(user.username)" class = "btn btn-info"> Update</button>
+                <button (click) = "deleteUser(user.username)" class = "btn btn-danger" style="margin-left: 10px"> Delete</button>
+                <button (click) = "userDetails(user.username)" class = "btn btn-info" style="margin-left: 10px"> View</button>
+            </td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,20 @@
+# Dipendenze e build Frontend (Angular)
+node_modules/
+dist/
+.angular/
+
+# Build e file temporanei Backend (Spring Boot / Maven)
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# File di configurazione IDE (VS Code, Eclipse, IntelliJ)
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# File di sistema
+.DS_Store
+Thumbs.db
